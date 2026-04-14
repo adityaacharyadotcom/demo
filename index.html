@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Lavina Pratap Bhambhani · Mindset Strategist</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap"
+    rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+
+<body>
+  <div class="ambient-bg">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+  </div>
+
+  <div class="floating-icons" id="floatingIcons">
+    <a href="https://wa.me/7990202179" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+  </div>
+
+  <div class="brain-nav">
+    <div class="brain-btn" onclick="toggleBrainMenu()"><i class="fas fa-brain"></i></div>
+    <div class="brain-dropdown" id="brainDropdown">
+      <a onclick="showPage('home')"><i class="fas fa-home"></i> Home</a>
+      <a onclick="showPage('mentor')"><i class="fas fa-star"></i> Mentor</a>
+      <a onclick="showPage('articles')"><i class="fas fa-newspaper"></i> Articles</a>
+      <a onclick="showPage('experiences')"><i class="fas fa-briefcase"></i> Experience</a>
+      <a onclick="showPage('testimonials')"><i class="fas fa-heart"></i> Testimonials</a>
+      <a onclick="showPage('books')"><i class="fas fa-book"></i> Books</a>
+      <a onclick="showPage('contact')"><i class="fas fa-envelope"></i> Contact</a>
+    </div>
+  </div>
+
+  <div id="page-home" class="page-section active-page">
+    <section class="hero-section">
+      <div class="hero-container">
+        <div class="hero-text"><span class="eyebrow">Mindset Strategist & Psychologist</span>
+          <h1 class="hero-title">AMBITION IS THE FIRST STEP TOWARDS <strong>SUCCESS</strong></h1>
+          <p class="hero-desc">Stop living on autopilot. Elevate your inner game with a Mindset Strategist, International Author, and Psychologist.</p>
+          <div class="signature-tagline">"For stronger minds, think Lavina!"</div>
+          <div class="hero-social">
+            <a href="https://www.instagram.com/lavina_bhambhani/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/lavina-pratap-bhambhani-0176051a9" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:bhambhanilavina25@gmail.com"><i class="fas fa-envelope"></i></a>
+          </div>
+          <button class="btn-primary">Start Your Transformation</button>
+        </div>
+        <div class="hero-visual">
+          <div class="image-frame"><img src="images/miss.webp" alt="Lavina Pratap Bhambhani"></div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="bio-section">
+      <div class="bio-card">
+        <h2 class="bio-name">Lavina Pratap Bhambhani</h2>
+        <div class="bio-titles">International Author • Psychologist • Researcher • Educator</div>
+        <div class="bio-quote"><i class="fas fa-quote-left"></i> Think of me as your behind-the-scenes advisor. I provide the real picture of what's happening inside your team and your mind, so you can thrive—not just run. <i class="fas fa-quote-right"></i></div>
+      </div>
+    </section>
+    
+    <section class="stats-section">
+      <div class="section-header">
+        <h2>Impact Metrics</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-arch"><i data-lucide="video" class="stat-icon" width="42" height="42"></i>
+          <div class="stat-number" data-target="75">0</div>
+          <div class="stat-label">Webinars Hosted</div>
+        </div>
+        <div class="stat-arch"><i data-lucide="trophy" class="stat-icon" width="42" height="42"></i>
+          <div class="stat-number" data-target="1">0</div>
+          <div class="stat-label">International Award</div>
+        </div>
+        <div class="stat-arch"><i data-lucide="users" class="stat-icon" width="42" height="42"></i>
+          <div class="stat-number" data-target="10">0</div>
+          <div class="stat-label">Collabs</div>
+        </div>
+        <div class="stat-arch"><i data-lucide="graduation-cap" class="stat-icon" width="42" height="42"></i>
+          <div class="stat-number" data-target="500">0</div>
+          <div class="stat-label">Mentored</div>
+        </div>
+        <div class="stat-arch"><i data-lucide="brain" class="stat-icon" width="42" height="42"></i>
+          <div class="stat-number" data-target="3">0</div>
+          <div class="stat-label">pro Domains</div>
+        </div>
+        <div class="stat-arch"><i data-lucide="calendar" class="stat-icon" width="42" height="42"></i>
+          <div class="stat-number" data-target="4">0</div>
+          <div class="stat-label">Years Impact</div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="services-section">
+      <div class="section-header">
+        <h2>The Mind Clarity Studio</h2>
+        <p>Transformative coaching for high-performers</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-brain"></i></div>
+          <h3>Mindset Mastery</h3>
+          <p>Actionable strategies to streamline operations and scale with confidence. Rewire limiting beliefs into empowering actions.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-clipboard-list"></i></div>
+          <h3>The "Inspected Report"</h3>
+          <p>High-level audits on employee mindset, behavior, and performance. Get the real picture of your organization's mental landscape.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>High-Performance Coaching</h3>
+          <p>One-on-one sessions to sharpen focus, leadership, and communication. Elevate your personal and professional game.</p>
+        </div>
+      </div>
+    </section>
+    
+    <section class="milestones-section">
+      <div class="section-header">
+        <h2>Career Milestones</h2>
+      </div>
+      <div class="milestones-grid">
+        <div class="milestone-card">
+          <div class="milestone-icon"><i class="fas fa-building"></i></div>
+          <div class="milestone-content">
+            <h4>Founder & Psychologist</h4>
+            <p>The Mind Clarity Studio</p>
+          </div>
+        </div>
+        <div class="milestone-card">
+          <div class="milestone-icon"><i class="fas fa-briefcase"></i></div>
+          <div class="milestone-content">
+            <h4>Former COO</h4>
+            <p>ArthX</p>
+          </div>
+        </div>
+        <div class="milestone-card">
+          <div class="milestone-icon"><i class="fas fa-rocket"></i></div>
+          <div class="milestone-content">
+            <h4>Portfolio Manager</h4>
+            <p>i-Hub Gujarat (Defence Startup Management)</p>
+          </div>
+        </div>
+        <div class="milestone-card">
+          <div class="milestone-icon"><i class="fas fa-user-graduate"></i></div>
+          <div class="milestone-content">
+            <h4>Scholar</h4>
+            <p>PhD Candidate in Psychology</p>
+          </div>
+        </div>
+        <div class="milestone-card">
+          <div class="milestone-icon"><i class="fas fa-shield-alt"></i></div>
+          <div class="milestone-content">
+            <h4>Researcher</h4>
+            <p>DRDO (Defence Institute of Psychological Research)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="vision-section">
+      <div class="vision-grid">
+        <div class="vision-card">
+          <h3><i class="fas fa-eye" style="margin-right:8px;"></i> The Vision</h3>
+          <p>Unlocking full mental potential for a life of clarity and purpose.</p>
+        </div>
+        <div class="vision-card">
+          <h3><i class="fas fa-bullseye" style="margin-right:8px;"></i> The Mission</h3>
+          <p>To provide transformative mind coaching that rewires thinking, breaks inner barriers, and cultivates lasting personal growth.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="carousel-section">
+      <div class="slide active" style="background-image:url('images/std.webp');"></div>
+      <div class="slide" style="background-image:url('images/nagrajan.webp');"></div>
+      <div class="slide" style="background-image:url('images/stup2.webp');"></div>
+      <div class="carousel-overlay">
+        <h2 class="carousel-text" id="carouselText">Sharing Some Experiences.</h2>
+      </div>
+    </section>
+    
+    <div class="section-header" style="margin-top:20px;">
+      <h2>Introduction</h2>
+      <p style="max-width:700px; margin:0 auto;">Watch my introduction to learn more about my approach to mindset transformation and high-performance coaching.</p>
+    </div>
+    
+    <section class="video-section">
+      <div class="video-wrapper">
+        <video id="promoVideo" class="custom-video" loop playsinline poster="images/images.jpg">
+          <source src="images/233204.mp4" type="video/mp4">
+        </video>
+        <div class="vid-controls">
+          <button id="playBtn" class="vid-btn"><i class="fas fa-play"></i></button>
+          <button id="soundBtn" class="vid-btn"><i class="fas fa-volume-mute"></i></button>
+        </div>
+      </div>
+    </section>
+    
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo"><i class="fas fa-brain"></i></div>
+          <h2>Lavina Bhambhani</h2>
+          <p>Mindset Strategist · Psychologist · International Author</p>
+        </div>
+        <div class="footer-col">
+          <h3>Navigate</h3>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Connect</h3>
+          <ul>
+            <li><a href="mailto:bhambhanilavina25@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/lavina-pratap-bhambhani-0176051a9">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/lavina_bhambhani/">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div style="text-align:center; opacity:0.7;">&copy; 2026 Lavina Pratap Bhambhani. All rights reserved.</div>
+    </footer>
+  </div>
+
+  <div id="page-mentor" class="page-section">
+    <div class="mentor-page">
+      <div class="mentor-container">
+        <div class="mentor-header">
+          <h2>Mentors</h2>
+          <p>The Champions who molded me into my Greatest Potential</p>
+        </div>
+        <div class="mentor-grid" id="mentorList">
+          <article class="mentor-item"><span class="mentor-number">01</span><div class="mentor-image-wrapper"><img src="images/dak.webp" alt="Dr. Arun Kumar" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Assistant Director - VIT Bhopal</span><h2 class="mentor-name">Dr. Arun Kumar</h2><p class="mentor-details">Highly accomplished academic with Doctorate from Sambalpur University, 18+ years experience in biotechnology. Published 62 papers, 8 Genbank submissions, 7 book chapters, 2 patents. Best Teacher award by HRD Minister.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">02</span><div class="mentor-image-wrapper"><img src="images/dakp.webp" alt="Dr. Arun Kumar Pullela" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Clinical Psychologist</span><h2 class="mentor-name">Dr. Arun Kumar Pullela</h2><p class="mentor-details">Licensed clinical psychologist experienced in counselling families, children, adolescents, adults. Expertise in CBT, DBT, ACT. Background in academia, private, government settings.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">03</span><div class="mentor-image-wrapper"><img src="images/rjk.webp" alt="Dr. Ranjeeta Kumari" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Asst. Director & Scientist 'C' at CFSL, Delhi</span><h2 class="mentor-name">Dr. Ranjeeta Kumari</h2><p class="mentor-details">M.A., P.G. Diploma in Clinical Psychology, PhD from Patna University. 13+ years expertise in lie detection techniques, forensic psychology applications for criminal investigations.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">04</span><div class="mentor-image-wrapper"><img src="images/du.webp" alt="Dr. Devina Upadhyay" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Associate Professor - SKIPS University</span><h2 class="mentor-name">Dr. Devina Upadhyay</h2><p class="mentor-details">14 years academic experience, MSc, MBA, MPhil, PhD in Statistics. Expertise: Quantitative Techniques, Research Methodology, Operations Research, Marketing Management.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">05</span><div class="mentor-image-wrapper"><img src="images/pas.webp" alt="Prof. (Dr.) Akhil Saiyed" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Vice Chancellor - GM Vastanvi University</span><h2 class="mentor-name">Prof. (Dr.) Akhil Saiyed</h2><p class="mentor-details">Accomplished Edupreneur, Trainer, Consultant, Law Professor with 15+ years experience. Former Pro VC at Gokul Global University, Director of Parul Institute of Law.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">06</span><div class="mentor-image-wrapper"><img src="images/dsp.webp" alt="Dr. Shivani Pandya" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Assistant Professor - NSIT, IFSCS</span><h2 class="mentor-name">Dr. Shivani Pandya</h2><p class="mentor-details">PhD in Nanotechnology, specialization in drug delivery systems and nanomaterials. Strong background in forensic applications, academic research and teaching.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">07</span><div class="mentor-image-wrapper"><img src="images/dkm.webp" alt="Dr. Krupa Mehta" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Director - US Work Study Pvt. Ltd</span><h2 class="mentor-name">Dr. Krupa Mehta</h2><p class="mentor-details">Expert in U.S. higher education admissions, specializing in STEM, business, engineering. Secures scholarships, tuition waivers. Women Economic Forum member.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">08</span><div class="mentor-image-wrapper"><img src="images/dry.webp" alt="Dr. Ravinder Yadav" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Scientist - DIPR, DRDO</span><h2 class="mentor-name">Dr. Ravinder Yadav</h2><p class="mentor-details">Dedicated scientist with passion for R&D in defense applications. Contributed to innovative techniques for army school students' research development.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">09</span><div class="mentor-image-wrapper"><img src="images/man.webp" alt="Miss Aarushi Narang" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">PhD Scholar - Bharathiar University</span><h2 class="mentor-name">Miss Aarushi Narang</h2><p class="mentor-details">Strong background in counseling, mental wellness. Expertise in stress management, emotional well-being, employee wellness. Facilitated workshops at Tata Power.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">10</span><div class="mentor-image-wrapper"><img src="images/mhp.webp" alt="Mr. Hitesh Porwal" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Founder - Bizstart</span><h2 class="mentor-name">Mr. Hitesh Porwal</h2><p class="mentor-details">Founded Bizstart, pre-incubation platform empowering educators and students in Tier 2,3,4 cities and rural India. Data-driven learning in local languages.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">11</span><div class="mentor-image-wrapper"><img src="images/ddt.webp" alt="Dr Dhara Thakore" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Head of Aarambh Incubation Centre - Anant University</span><h2 class="mentor-name">Dr Dhara Thakore</h2><p class="mentor-details">Extensive experience in technology transfer, incubation. Led WINS program, Student Startup Policy. PhD from IIT Delhi, industrial biotechnology expert.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">12</span><div class="mentor-image-wrapper"><img src="images/pag.webp" alt="Prof. (Dr.) Ajit Gangawane" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Registrar - Swaminarayan University</span><h2 class="mentor-name">Prof. (Dr.) Ajit Gangawane</h2><p class="mentor-details">PhD in Biochemistry from Mumbai University. 21 years experience in research, teaching, academic administration. 75 research papers, 3 textbooks authored.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">13</span><div class="mentor-image-wrapper"><img src="images/ddb.webp" alt="Dr. Dharmishtha Barot" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Assistant Professor - M.B. Patel Science College</span><h2 class="mentor-name">Dr. Dharmishtha Barot</h2><p class="mentor-details">PhD (Physics) from Gujarat University. Research on dielectric properties, electrical conductivity, material science. Strong emphasis on experimental physics.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">14</span><div class="mentor-image-wrapper"><img src="images/ddm.webp" alt="Dr. Deepak Makwana" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Founder Regional Director (India) - The Alpha Group International</span><h2 class="mentor-name">Dr. Deepak Makwana</h2><p class="mentor-details">22+ years experience, trained 4.8 lakh individuals, coached 8,764 business owners. Master Hypnotist, Graphologist, expert in psychic surgery and spirituality.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">15</span><div class="mentor-image-wrapper"><img src="images/map.webp" alt="Mr. Aniket Pandya" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Entrepreneur, TEDX Speaker - Aniradichita Theatre</span><h2 class="mentor-name">Mr. Aniket Pandya</h2><p class="mentor-details">Applies performing arts to marketing, HR, CSR, entertainment, education. Executed 5,000+ plays. Expert in digital marketing and event promotion.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">16</span><div class="mentor-image-wrapper"><img src="images/dac.webp" alt="Dr. Arushi Chawla" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Head of Department - Lloyd institute of forensic science</span><h2 class="mentor-name">Dr. Arushi Chawla</h2><p class="mentor-details">Specialization in Forensic Odontology. Master's from NFSU, pursuing PhD. Dedicated to advancing research and education through webinars and collaborations.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">17</span><div class="mentor-image-wrapper"><img src="images/mdn.webp" alt="Mr. Dwij Nandwani" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Lead learning and development - IMS group</span><h2 class="mentor-name">Mr. Dwij Nandwani</h2><p class="mentor-details">Master Trainer certified by NIESBUD, Government of India. Skilled psychologist, organizational development specialist. Founder of #NoteKiyaJaye.</p></div></article>
+          <article class="mentor-item"><span class="mentor-number">18</span><div class="mentor-image-wrapper"><img src="images/chvr.webp" alt="Colonel Harindra Vyas (Retired)" class="mentor-image-frame"></div><div class="mentor-content"><span class="mentor-post">Indian Army Veteran</span><h2 class="mentor-name">Colonel Harindra Vyas (Retired)</h2><p class="mentor-details">35 years distinguished service in Indian Army. Unparalleled expertise in leadership, human resources, logistics, security. Embodiment of discipline and resilience.</p></div></article>
+        </div>
+      </div>
+    </div>
+    <footer class="footer" style="margin-top:0;">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo"><i class="fas fa-brain"></i></div>
+          <h2>Lavina Bhambhani</h2>
+        </div>
+      </div>
+      <div style="text-align:center; opacity:0.7; padding-bottom:20px;">&copy; 2026 Lavina Pratap Bhambhani.</div>
+    </footer>
+  </div>
+
+  <div id="page-articles" class="page-section">
+    <div class="articles-page" id="articlesListPage">
+      <div class="section-header">
+        <h2>Journal & Articles</h2>
+        <p>Insights on mindfulness, psychology, and feminine leadership.</p>
+      </div>
+      <div class="articles-grid" id="articlesGrid">
+        <div class="article-card" onclick="showFullArticle('article-0')">
+          <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?w=800" class="article-img">
+          <div class="article-content">
+            <span class="article-category">Mindfulness</span>
+            <h3 class="article-title">The Art of Mindful Living</h3>
+            <p class="article-excerpt">Discover how small daily rituals can transform your mental clarity and emotional resilience.</p>
+          </div>
+        </div>
+        <div class="article-card" onclick="showFullArticle('article-1')">
+          <img src="https://images.unsplash.com/photo-1518604666860-7ed2a727e8b6?w=800" class="article-img">
+          <div class="article-content">
+            <span class="article-category">Psychology</span>
+            <h3 class="article-title">Boundaries as Self‑Care</h3>
+            <p class="article-excerpt">Learn why setting healthy limits is the ultimate act of self‑respect and emotional well‑being.</p>
+          </div>
+        </div>
+        <div class="article-card" onclick="showFullArticle('article-2')">
+          <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=800" class="article-img">
+          <div class="article-content">
+            <span class="article-category">Leadership</span>
+            <h3 class="article-title">Feminine Leadership</h3>
+            <p class="article-excerpt">Redefining power through collaboration, empathy, and authentic presence.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div id="fullArticlePage" class="full-article-page" style="display:none;">
+      <button class="back-button" onclick="backToArticles()"><i class="fas fa-arrow-left"></i> Back</button>
+      <div id="article-0" class="full-article-content" style="display:none;">
+        <h1 class="full-article-title">The Art of Mindful Living</h1>
+        <div style="color:var(--text-warm); margin-bottom:20px;">Mindfulness · Lavina Bhambhani · Mar 15, 2026</div>
+        <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?w=800" class="full-article-img">
+        <div class="full-article-body">
+          <p>In our fast‑paced world, mindfulness offers a sanctuary. Start with five minutes of conscious breathing each morning. Over time, this simple act rewires neural pathways, reducing stress and increasing focus. Research shows mindfulness can decrease anxiety by up to 30%.</p>
+        </div>
+      </div>
+      <div id="article-1" class="full-article-content" style="display:none;">
+        <h1 class="full-article-title">Boundaries as Self‑Care</h1>
+        <div style="color:var(--text-warm); margin-bottom:20px;">Psychology · Lavina Bhambhani · Apr 2, 2026</div>
+        <img src="https://images.unsplash.com/photo-1518604666860-7ed2a727e8b6?w=800" class="full-article-img">
+        <div class="full-article-body">
+          <p>Setting boundaries isn't selfish—it's essential for sustainable relationships and mental health. A boundary is a clear line that protects your time, emotional space, and values.</p>
+          <p>Begin by identifying where you feel drained. Communicate needs using 'I' statements. Consistency strengthens self‑trust.</p>
+        </div>
+      </div>
+      <div id="article-2" class="full-article-content" style="display:none;">
+        <h1 class="full-article-title">Feminine Leadership</h1>
+        <div style="color:var(--text-warm); margin-bottom:20px;">Leadership · Lavina Bhambhani · Apr 18, 2026</div>
+        <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=800" class="full-article-img">
+        <div class="full-article-body">
+          <p>Feminine leadership embodies collaboration over competition, empathy over ego. Cultivate active listening, lead with vulnerability, prioritize well‑being. These traits create environments where everyone thrives.</p>
+        </div>
+      </div>
+      <button class="back-button" style="margin-top:30px;" onclick="backToArticles()"><i class="fas fa-arrow-left"></i> Back</button>
+    </div>
+    
+    <footer class="footer" style="margin-top:0;">
+      <div style="text-align:center; opacity:0.7; padding:20px;">&copy; 2026 Lavina Pratap Bhambhani.</div>
+    </footer>
+  </div>
+
+  <div id="page-experiences" class="page-section">
+    <div class="experiences-page">
+      <div class="section-header">
+        <h2>Experience</h2>
+        <p>Building skills through real-world experience</p>
+      </div>
+      <div class="experience-feed" id="experienceFeed">
+        <div class="experience-card"><img src="images/std.webp" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Startup Demo Day, Feb 2024</h3><p class="exp-caption">Participated in Startup Demo Day hosted by i-Hub and Collector's Office, Mehsana. A vibrant platform for innovative startups to showcase ideas and connect with investors.</p></div></div>
+        <div class="experience-card"><img src="images/msm.webp" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Core team - Amrit Mehsana Startup Mission</h3><p class="exp-caption">Founding team member building a dynamic startup ecosystem that fosters innovation and accelerates growth in Mehsana district.</p></div></div>
+        <div class="experience-card"><img src="images/smau.webp" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Startup Meet at Anant University</h3><p class="exp-caption">Valuable insights on consistency in building and scaling a successful business. Learned from industry experts and peers.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">MOU Signing: Anant University & ArthX Drones</h3><p class="exp-caption">Signed MOU between Anant University and ArthX Drones Private Limited, marking exciting collaboration in drone technology incubation.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Hosted Defence Startups Meeting at i-Hub</h3><p class="exp-caption">Under guidance of i-Hub pioneers, hosted crucial meeting fostering collaboration between defence sector and innovators.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">AWS Community Collaboration at i-Hub</h3><p class="exp-caption">Celebrated entrepreneurial spirit of Government Polytechnic for Girls students. Discussed resources and mentorship available.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Webinar at IIT Bombay E-Cell Boot Camp</h3><p class="exp-caption">Invited as author of Career Mentor to deliver session on making right career choices, sharing insights with aspiring professionals.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Startup Culture Session for School Students</h3><p class="exp-caption">Interactive session ignited curiosity and fostered growth mindset among young minds, encouraging entrepreneurial exploration.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Hosted International Students at i-Hub</h3><p class="exp-caption">Shared insights on policies, grants, and support available to Indian startups with international student delegation.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Mehsana Startup Mahotsav</h3><p class="exp-caption">Participated in AMRIT Mehsana Startup Mahotsav, celebrating innovation and engaging with aspiring entrepreneurs across the region.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Oklahoma University Delegation Visit</h3><p class="exp-caption">Part of visit by Oklahoma University representatives to i-Hub, fostering valuable international connections.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Team Mehsana Explores i-Hub Ahmedabad</h3><p class="exp-caption">Visit to startup incubation center provided deeper insights into innovation technologies and startup ecosystems.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Startup Ecosystem Session at Government Polytechnic</h3><p class="exp-caption">Introduced students to dynamic world of startups, covering entrepreneurial mindset, opportunities, and government schemes.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Felicitated as 'Startup Mitra' by DM Mehsana</h3><p class="exp-caption">Honored by M. Nagarajan IAS as 'Startup Mitra' for contributions to fostering innovation and entrepreneurship in the region.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1523580494863-6f3031224cc2?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Motivational Session at Swaminarayan University</h3><p class="exp-caption">Delivered inspiring session on entrepreneurship, emphasizing innovation, resilience, and risk-taking.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">PhD Scholar Journey at Bharathiar University</h3><p class="exp-caption">Collaborative learning environment with talented fellow scholars and professors has been truly fulfilling and inspiring.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1591115765373-5207764f72e4?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Hosted 75 Webinar Series for Amrit Mehsana</h3><p class="exp-caption">Successfully hosted 75 webinars focusing on entrepreneurship, innovation, and startup growth, empowering aspiring entrepreneurs.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Fieldwork at Central Institute of Psychiatry</h3><p class="exp-caption">Hands-on experience in mental health, working with professionals in patient assessments and therapeutic interventions.</p></div></div>
+        <div class="experience-card"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800" class="exp-image"><div class="exp-content"><h3 class="exp-heading">Started Teaching Career at Parul University</h3><p class="exp-caption">Role as Assistant Professor ignited passion for teaching and learning, nurturing young minds and shaping their academic journey.</p></div></div>
+      </div>
+    </div>
+    <footer class="footer" style="margin-top:0;">
+      <div style="text-align:center; opacity:0.7; padding:20px;">&copy; 2026 Lavina Pratap Bhambhani.</div>
+    </footer>
+  </div>
+
+  <div id="page-testimonials" class="page-section">
+    <div class="testimonials-page">
+      <div class="section-header">
+        <h2>Client Testimonials</h2>
+        <p>Words from those who've transformed their lives.</p>
+      </div>
+      <div class="testimonial-slides" id="testimonialSlides">
+        <div class="testimonial-card">
+          <video class="testimonial-video" controls poster="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=600">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+          </video>
+          <div class="testimonial-quote">"Your words, our motivation. Thank you for trusting us with your transformation journey."</div>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100" class="testimonial-avatar">
+            <div><div class="testimonial-name">Neeta Nihalani</div><div class="testimonial-role">Mindfulness Client</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"Lavina's guidance helped me find clarity and purpose. The boundaries workshop changed my relationships completely."</div>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100" class="testimonial-avatar">
+            <div><div class="testimonial-name">Mira Kapoor</div><div class="testimonial-role">Workshop Graduate</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <video class="testimonial-video" controls poster="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600">
+            <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+          </video>
+          <div class="testimonial-quote">"One‑on‑one mentoring gave me confidence to step into leadership I'd been avoiding for years."</div>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100" class="testimonial-avatar">
+            <div><div class="testimonial-name">Priya Sharma</div><div class="testimonial-role">Mind Coach Client</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"The Mind Clarity Studio retreat was magical. Reconnected with my inner voice and found my true north."</div>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100" class="testimonial-avatar">
+            <div><div class="testimonial-name">Sophie Laurent</div><div class="testimonial-role">Retreat Participant</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-dots" id="sliderDots"></div>
+      <div class="slider-arrows">
+        <button class="slider-arrow" onclick="prevTestimonial()"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-arrow" onclick="nextTestimonial()"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+    <footer class="footer" style="margin-top:0;">
+      <div style="text-align:center; opacity:0.7; padding:20px;">&copy; 2026 Lavina Pratap Bhambhani.</div>
+    </footer>
+  </div>
+
+  <div id="page-books" class="page-section">
+    <div class="books-page">
+      <div class="section-header">
+        <h2>Recommended Reading</h2>
+      </div>
+      <div class="book-display">
+        <div class="book-details"><img src="images/book.jpg" class="book-cover" alt="Atomic Habits">
+          <div class="book-info">
+            <h3 class="book-title">Atomic Habits</h3>
+            <p class="book-author">by James Clear</p>
+            <p class="book-description">Tiny Changes, Remarkable Results. No matter your goals, Atomic Habits offers a proven framework for improving—every day.</p>
+            <a href="https://amzn.in/d/0gax05KR" class="buy-btn" target="_blank"><i class="fas fa-shopping-cart"></i> Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="footer" style="margin-top:0;">
+      <div style="text-align:center; opacity:0.7; padding:20px;">&copy; 2026 Lavina Pratap Bhambhani.</div>
+    </footer>
+  </div>
+
+  <div id="page-contact" class="page-section">
+    <div class="contact-page">
+      <div class="contact-wrapper">
+        <div class="contact-title">
+          <h1>Get in Touch</h1>
+        </div>
+        <form class="contact-form">
+          <div class="input-group"><span class="input-label">Name</span><input type="text" placeholder="Your name"></div>
+          <div class="input-group"><span class="input-label">Organization</span><input type="text" placeholder="Studio / Company"></div>
+          <div class="input-group"><span class="input-label">Phone</span><input type="tel" placeholder="+00 000"></div>
+          <div class="input-group"><span class="input-label">Email</span><input type="email" placeholder="hello@address.com"></div>
+          <div class="input-group"><span class="input-label">Message</span><textarea placeholder="Describe your intent"></textarea></div>
+          <button type="submit" class="btn-connect">Connect</button>
+        </form>
+      </div>
+    </div>
+    <footer class="footer" style="margin-top:0;">
+      <div style="text-align:center; opacity:0.7; padding:20px;">&copy; 2026 Lavina Pratap Bhambhani.</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+      
+      window.toggleBrainMenu = () => { document.getElementById('brainDropdown').classList.toggle('active'); };
+      document.addEventListener('click', (e) => { if (!e.target.closest('.brain-nav')) document.getElementById('brainDropdown').classList.remove('active'); });
+
+      let lastScroll = 0;
+      const floatingIcons = document.getElementById('floatingIcons');
+      window.addEventListener('scroll', () => {
+        const currentScroll = window.pageYOffset;
+        if (currentScroll > lastScroll && currentScroll > 200) floatingIcons.classList.add('hidden');
+        else floatingIcons.classList.remove('hidden');
+        lastScroll = currentScroll;
+      });
+
+      const testimonialSlides = document.getElementById('testimonialSlides');
+      const totalSlides = document.querySelectorAll('.testimonial-card').length;
+      const dotsContainer = document.getElementById('sliderDots');
+      let currentTestimonial = 0;
+
+      function updateSlider() { 
+        testimonialSlides.scrollTo({ left: testimonialSlides.offsetWidth * currentTestimonial, behavior: 'smooth' }); 
+        document.querySelectorAll('.slider-dot').forEach((d, i) => d.classList.toggle('active', i === currentTestimonial));
+      }
+      
+      window.nextTestimonial = () => { currentTestimonial = (currentTestimonial + 1) % totalSlides; updateSlider(); };
+      window.prevTestimonial = () => { currentTestimonial = (currentTestimonial - 1 + totalSlides) % totalSlides; updateSlider(); };
+      
+      if(dotsContainer && totalSlides > 0) {
+        dotsContainer.innerHTML = Array.from({ length: totalSlides }, (_, i) => `<span class="slider-dot ${i === 0 ? 'active' : ''}" onclick="currentTestimonial=${i};updateSlider()"></span>`).join('');
+      }
+
+      window.showFullArticle = (id) => {
+        document.getElementById('articlesListPage').style.display = 'none';
+        const fp = document.getElementById('fullArticlePage'); 
+        fp.style.display = 'block';
+        document.querySelectorAll('.full-article-content').forEach(el => el.style.display = 'none');
+        document.getElementById(id).style.display = 'block';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+      
+      window.backToArticles = () => { 
+        document.getElementById('articlesListPage').style.display = 'block'; 
+        document.getElementById('fullArticlePage').style.display = 'none'; 
+      };
+
+      window.showPage = (pageId) => {
+        document.querySelectorAll('.page-section').forEach(p => p.classList.remove('active-page'));
+        document.getElementById(`page-${pageId}`).classList.add('active-page');
+        document.getElementById('brainDropdown').classList.remove('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        if (pageId === 'home') startCarousel();
+      };
+
+      const slides = document.querySelectorAll('#page-home .slide');
+      const carouselText = document.getElementById('carouselText');
+      const texts = ["Startup Demo Day", "Felicitated as 'Startup Mitra' by M. Nagarajan IAS", "Startup Culture in India for School Student as a part of i-Hub team member "];
+      let currentSlide = 0, interval;
+      
+      function nextSlide() { 
+        if (!slides.length) return; 
+        slides[currentSlide].classList.remove('active'); 
+        if(carouselText) carouselText.style.opacity = '0';
+        currentSlide = (currentSlide + 1) % slides.length; 
+        setTimeout(() => { 
+          slides[currentSlide].classList.add('active'); 
+          if(carouselText) {
+            carouselText.innerText = texts[currentSlide]; 
+            carouselText.style.opacity = '1'; 
+          }
+        }, 400);
+      }
+      
+      function startCarousel() { 
+        if (interval) clearInterval(interval); 
+        interval = setInterval(nextSlide, 5000);
+      }
+      startCarousel();
+
+      const video = document.getElementById('promoVideo'), playBtn = document.getElementById('playBtn'), soundBtn = document.getElementById('soundBtn');
+      if (video) { 
+        video.muted = true; video.loop = true; 
+        const update = () => { 
+          playBtn.innerHTML = video.paused ? '<i class="fas fa-play"></i>' : '<i class="fas fa-pause"></i>'; 
+          soundBtn.innerHTML = video.muted ? '<i class="fas fa-volume-mute"></i>' : '<i class="fas fa-volume-up"></i>'; 
+        };
+        playBtn.onclick = () => { video.paused ? video.play() : video.pause(); update(); }; 
+        soundBtn.onclick = () => { video.muted = !video.muted; update(); }; 
+        video.addEventListener('play', update); 
+        video.addEventListener('pause', update); 
+        update(); 
+      }
+
+      const obs = new IntersectionObserver((e) => { 
+        e.forEach(en => { 
+          if (en.isIntersecting) { 
+            let c = en.target, t = +c.dataset.target, n = 0; 
+            const up = () => { 
+              if (n < t) { 
+                n = Math.min(n + t / 200, t); 
+                c.innerText = Math.floor(n); 
+                requestAnimationFrame(up); 
+              } else { 
+                c.innerText = t + '+'; 
+              } 
+            }; 
+            up(); 
+            obs.unobserve(c); 
+          } 
+        }); 
+      }, { threshold: 0.3 });
+      
+      document.querySelectorAll('#page-home .stat-number').forEach(c => obs.observe(c));
+    })();
+  </script>
+</body>
+</html>
