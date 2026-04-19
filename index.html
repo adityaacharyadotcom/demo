@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Pacific Travel Agency · Discover Your Favorite Place</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/css/bootstrap.min.css">
+    
+    <style>
+        :root {
+            --accent: #f39c12;
+            --glass-bg: rgba(15, 22, 35, 0.85); 
+            --glass-border: rgba(255, 255, 255, 0.15);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            background-color: #050505;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 16px;
+            color: #f8f9fa;
+            scroll-snap-type: y mandatory;
+            overflow-x: hidden;
+        }
+        
+        section.stacked-page {
+            min-height: 100vh;
+            scroll-snap-align: start;
+            scroll-snap-stop: always;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            box-shadow: 0 -25px 50px rgba(0,0,0,0.8);
+            position: relative;
+        }
+        
+        @media (max-width: 768px) {
+            section.stacked-page {
+                background-attachment: scroll;
+                padding: 40px 15px;
+            }
+        }
+        
+        #page1 { background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.65)), url('https://images.pexels.com/photos/3601425/pexels-photo-3601425.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1200&dpr=2'); }
+        #page2 { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url('https://images.pexels.com/photos/261204/pexels-photo-261204.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1200&dpr=2'); }
+        #page3 { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url('https://images.pexels.com/photos/2387873/pexels-photo-2387873.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1200&dpr=2'); }
+        #page4 { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url('https://images.pexels.com/photos/2166711/pexels-photo-2166711.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1200&dpr=2'); }
+        #page5 { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url('https://images.pexels.com/photos/457882/pexels-photo-457882.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1200&dpr=2'); }
+        #page6 { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url('https://images.pexels.com/photos/1659438/pexels-photo-1659438.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1200&dpr=2'); }
+        #page7 { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url('https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1200&dpr=2'); }
+        #page8 { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url('https://images.pexels.com/photos/1323550/pexels-photo-1323550.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1200&dpr=2'); }
+        #page9 { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url('https://images.pexels.com/photos/189296/pexels-photo-189296.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1200&dpr=2'); align-items: flex-start; }
+
+        .content-wrap {
+            width: 100%;
+            max-width: 1300px;
+            margin: auto;
+            position: relative;
+        }
+        
+        .font-cursive {
+            font-family: 'Dancing Script', cursive;
+            font-weight: 700;
+            color: var(--accent);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+            font-size: 3.8rem;
+            line-height: 1.1;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            text-transform: capitalize;
+            color: #ffffff;
+            letter-spacing: -0.5px;
+        }
+        
+        h1 {
+            font-size: 4.5rem;
+            text-shadow: 0 4px 15px rgba(0,0,0,0.8);
+            line-height: 1.2;
+        }
+        
+        p {
+            opacity: 0.95;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+        
+        a {
+            color: var(--accent);
+            transition: 0.3s;
+        }
+        
+        a:hover {
+            color: white;
+            text-decoration: none;
+        }
+        
+        .glass-panel {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+            transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+        
+        .glass-panel:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+            border-color: rgba(243, 156, 18, 0.4);
+        }
+        
+        .data-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 30px;
+            transition: all 0.5s ease;
+        }
+        
+        .data-card:hover {
+            transform: scale(1.03) translateY(-10px);
+            border-color: var(--accent);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+        }
+        
+        .data-card img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+            transition: 0.5s;
+        }
+        
+        .data-card:hover img {
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 90%);
+            transform: scale(1.05);
+        }
+        
+        .data-card .card-body {
+            padding: 25px;
+        }
+        
+        .data-card small {
+            display: block;
+            margin-top: 10px;
+            color: #aaa;
+            font-size: 0.8rem;
+        }
+        
+        .btn-custom {
+            background: linear-gradient(45deg, var(--accent), #e67e22);
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            border: none;
+            border-radius: 30px;
+            padding: 14px 35px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            transition: all 0.4s;
+            box-shadow: 0 8px 20px rgba(243, 156, 18, 0.4);
+            cursor: pointer;
+        }
+        
+        .btn-custom:hover {
+            background: linear-gradient(45deg, #e67e22, var(--accent));
+            color: #fff;
+            transform: translateY(-4px);
+            box-shadow: 0 12px 25px rgba(243, 156, 18, 0.6);
+        }
+
+        .video-thumbnail {
+            position: relative;
+            display: block;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+            border: 2px solid rgba(255,255,255,0.1);
+        }
+        
+        .video-thumbnail img {
+            width: 100%;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .video-thumbnail .overlay {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s ease;
+        }
+        
+        .video-thumbnail:hover img {
+            transform: scale(1.08);
+        }
+        
+        .video-thumbnail:hover .overlay {
+            background: rgba(0,0,0,0.1);
+        }
+        
+        .play-btn-pulse {
+            width: 80px;
+            height: 80px;
+            background: var(--accent);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            padding-left: 5px; 
+            box-shadow: 0 0 0 0 rgba(243, 156, 18, 0.7);
+            animation: pulse-play 2s infinite;
+        }
+        
+        @keyframes pulse-play {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(243, 156, 18, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 15px rgba(243, 156, 18, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(243, 156, 18, 0); }
+        }
+
+        .reveal-up, .reveal-left, .reveal-right {
+            opacity: 0;
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-up { transform: translateY(60px) scale(0.95); }
+        .reveal-left { transform: translateX(-60px); }
+        .reveal-right { transform: translateX(60px); }
+        
+        .stacked-page.is-visible .reveal-up { opacity: 1; transform: translateY(0) scale(1); }
+        .stacked-page.is-visible .reveal-left { opacity: 1; transform: translateX(0); }
+        .stacked-page.is-visible .reveal-right { opacity: 1; transform: translateX(0); }
+        
+        .delay-1 { transition-delay: 0.1s; }
+        .delay-2 { transition-delay: 0.2s; }
+        .delay-3 { transition-delay: 0.3s; }
+        .delay-4 { transition-delay: 0.4s; }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .floating-element {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .form-control, .form-control:focus {
+            background: rgba(255,255,255,0.1);
+            border: 2px solid rgba(255,255,255,0.2);
+            color: white;
+            border-radius: 12px;
+            font-weight: 500;
+        }
+        
+        .form-control::placeholder {
+            color: rgba(255,255,255,0.6);
+        }
+        
+        option {
+            background: #1a1a1a;
+            color: #fff;
+        }
+        
+        .navbar-brand {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 900;
+            line-height: 1;
+        }
+        
+        .navbar-brand span {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            display: block;
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+            color: var(--accent);
+            text-transform: uppercase;
+        }
+        
+        .nav-link {
+            color: white !important;
+            font-weight: 600;
+            margin: 0 10px;
+            position: relative;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--accent);
+            transition: 0.3s;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .tab-content { margin-top: 30px; }
+        .tab-pane { animation: fadeIn 0.5s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #050505; }
+        ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 10px; }
+        
+        @media (max-width: 576px) {
+            .font-cursive { font-size: 2.8rem; }
+            h1 { font-size: 2.8rem; }
+            .glass-panel { padding: 25px; }
+            .navbar-brand { font-size: 1.8rem; }
+        }
+        
+        .navbar-toggler { border: none; }
+        footer a:hover { color: var(--accent) !important; }
+    </style>
+</head>
+<body>
+
+<section id="page1" class="stacked-page">
+    <div class="content-wrap d-flex flex-column h-100">
+        <nav class="navbar navbar-expand-lg navbar-dark mb-auto reveal-up">
+            <a class="navbar-brand" href="#page1">Pacific<span>Travel Agency</span></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="fa fa-bars text-white fa-2x"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="ftco-nav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a href="#page1" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#page3" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#page4" class="nav-link">Destination</a></li>
+                    <li class="nav-item"><a href="#page5" class="nav-link">Hotel</a></li>
+                    <li class="nav-item"><a href="#page8" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="#page9" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        
+        <div class="row align-items-center flex-grow-1 mt-5">
+            <div class="col-lg-7 col-md-12 reveal-left delay-1">
+                <div style="background: transparent; border: none; box-shadow: none;">
+                    <span class="font-cursive">Welcome to Pacific</span>
+                    <h1 class="mb-4">Discover Your Favorite Place with Us</h1>
+                    <p class="lead text-uppercase font-weight-bold" style="letter-spacing: 2px; color: var(--accent);">Travel to any corner of the world, without going around in circles</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 offset-lg-1 col-md-12 text-center reveal-right delay-2 mt-5 mt-lg-0">
+                <a href="https://youtu.be/5AXKCn4Uh8w" target="_blank" rel="noopener noreferrer" class="video-thumbnail mx-auto floating-element" style="max-width: 320px;">
+                    <img src="https://images.pexels.com/photos/1659438/pexels-photo-1659438.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Watch Our Story">
+                    <div class="overlay">
+                        <div class="play-btn-pulse"><i class="fa fa-play"></i></div>
+                    </div>
+                </a>
+                <h5 class="mt-4 font-weight-bold text-white">Watch Our Story</h5>
+            </div>
+        </div>
+        
+        <div class="text-center mt-auto pb-4 reveal-up delay-3">
+            <p class="font-weight-bold text-uppercase" style="letter-spacing: 2px;"><i class="fa fa-chevron-down fa-2x floating-element text-warning mb-2"></i><br>Scroll</p>
+        </div>
+    </div>
+</section>
+
+<section id="page2" class="stacked-page">
+    <div class="content-wrap m-auto w-100">
+        <div class="glass-panel reveal-up">
+            <div class="text-center mb-5">
+                <span class="font-cursive">Find Your Dream</span>
+                <h2>Search Your Tour or Hotel</h2>
+                <div class="nav nav-pills justify-content-center mt-4" role="tablist">
+                    <a class="nav-link active btn-custom mr-3 text-white" id="tab-tour" data-toggle="pill" href="#tour-content" role="tab" aria-selected="true">Search Tour</a>
+                    <a class="nav-link btn-custom text-white" id="tab-hotel" data-toggle="pill" href="#hotel-content" role="tab" aria-selected="false">Hotel</a>
+                </div>
+            </div>
+            <div class="tab-content reveal-up delay-1">
+                <div class="tab-pane fade show active" id="tour-content" role="tabpanel">
+                    <form>
+                        <div class="row align-items-end">
+                            <div class="col-md-3 mb-3">
+                                <label class="font-weight-bold text-warning"><i class="fa fa-map-marker mr-2"></i>Destination</label>
+                                <input type="text" class="form-control py-4" placeholder="Search place">
+                            </div>
+                            <div class="col-md-2 mb-3">
+                                <label class="font-weight-bold text-warning"><i class="fa fa-calendar mr-2"></i>Check-in date</label>
+                                <input type="text" class="form-control py-4" placeholder="Check In Date" onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'">
+                            </div>
+                            <div class="col-md-2 mb-3">
+                                <label class="font-weight-bold text-warning"><i class="fa fa-calendar mr-2"></i>Check-out date</label>
+                                <input type="text" class="form-control py-4" placeholder="Check Out Date" onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'">
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label class="font-weight-bold text-warning"><i class="fa fa-dollar mr-2"></i>Price Limit</label>
+                                <select class="form-control" style="height: calc(1.5em + 1.5rem + 2px);">
+                                    <option>$100</option><option>$10,000</option><option>$50,000</option><option>$100,000</option>
+                                    <option>$200,000</option><option>$300,000</option><option>$400,000</option><option>$500,000</option>
+                                    <option>$600,000</option><option>$700,000</option><option>$800,000</option><option>$900,000</option>
+                                    <option>$1,000,000</option><option>$2,000,000</option>
+                                </select>
+                            </div>
+                            <div class="col-md-2 mb-3">
+                                <button type="submit" class="btn btn-custom btn-block" style="height: calc(1.5em + 1.5rem + 2px);">Search</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="tab-pane fade" id="hotel-content" role="tabpanel">
+                    <form>
+                        <div class="row align-items-end">
+                            <div class="col-md-3 mb-3"><label class="font-weight-bold text-warning">Destination</label><input type="text" class="form-control py-4" placeholder="Search place"></div>
+                            <div class="col-md-2 mb-3"><label class="font-weight-bold text-warning">Check-in</label><input type="text" class="form-control py-4" placeholder="Check In Date" onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'"></div>
+                            <div class="col-md-2 mb-3"><label class="font-weight-bold text-warning">Check-out</label><input type="text" class="form-control py-4" placeholder="Check Out Date" onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'"></div>
+                            <div class="col-md-3 mb-3"><label class="font-weight-bold text-warning">Price Limit</label><select class="form-control" style="height: calc(1.5em + 1.5rem + 2px);"><option>$100</option><option>$10,000</option><option>$50,000</option><option>$100,000</option><option>$500,000</option><option>$1,000,000</option></select></div>
+                            <div class="col-md-2 mb-3"><button type="submit" class="btn btn-custom btn-block" style="height: calc(1.5em + 1.5rem + 2px);">Search</button></div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="page3" class="stacked-page">
+    <div class="content-wrap m-auto">
+        <div class="row align-items-center">
+            <div class="col-lg-5 mb-5 reveal-left">
+                <div class="glass-panel text-left">
+                    <span class="font-cursive">Welcome to Pacific</span>
+                    <h2 class="mb-4">It's time to start your adventure</h2>
+                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean. A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+                    <a href="#page4" class="btn btn-custom mt-4 d-inline-block">Search Destination</a>
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <div class="row">
+                    <div class="col-sm-6 mb-4 reveal-up delay-1"><div class="glass-panel text-center h-100 p-4"><div class="floating-element mb-3"><i class="fa fa-parachute-box fa-3x text-warning"></i></div><h4 class="mb-3">Activities</h4><p class="small">A small river named Duden flows by their place and supplies it with the necessary</p><span class="badge badge-dark mt-2 p-2">services-1</span></div></div>
+                    <div class="col-sm-6 mb-4 reveal-up delay-2"><div class="glass-panel text-center h-100 p-4"><div class="floating-element mb-3"><i class="fa fa-route fa-3x text-warning"></i></div><h4 class="mb-3">Travel Arrangements</h4><p class="small">A small river named Duden flows by their place and supplies it with the necessary</p><span class="badge badge-dark mt-2 p-2">services-2</span></div></div>
+                    <div class="col-sm-6 mb-4 reveal-up delay-3"><div class="glass-panel text-center h-100 p-4"><div class="floating-element mb-3"><i class="fa fa-user-circle-o fa-3x text-warning"></i></div><h4 class="mb-3">Private Guide</h4><p class="small">A small river named Duden flows by their place and supplies it with the necessary</p><span class="badge badge-dark mt-2 p-2">services-3</span></div></div>
+                    <div class="col-sm-6 mb-4 reveal-up delay-4"><div class="glass-panel text-center h-100 p-4"><div class="floating-element mb-3"><i class="fa fa-map-o fa-3x text-warning"></i></div><h4 class="mb-3">Location Manager</h4><p class="small">A small river named Duden flows by their place and supplies it with the necessary</p><span class="badge badge-dark mt-2 p-2">services-4</span></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="page4" class="stacked-page">
+    <div class="content-wrap m-auto text-center w-100">
+        <div class="glass-panel d-inline-block px-5 py-4 mb-5 reveal-up">
+            <span class="font-cursive">Pacific Provide Places</span>
+            <h2 class="mb-0">Select Your Destination</h2>
+        </div>
+        <div class="row" id="destinations-container"></div>
+    </div>
+</section>
+
+<section id="page5" class="stacked-page">
+    <div class="content-wrap m-auto text-center w-100">
+        <div class="glass-panel d-inline-block px-5 py-4 mb-5 reveal-up">
+            <span class="font-cursive">Destination</span>
+            <h2 class="mb-0">Tour Packages</h2>
+        </div>
+        <div class="row text-left" id="tours-container"></div>
+    </div>
+</section>
+
+<section id="page6" class="stacked-page">
+    <div class="content-wrap m-auto">
+        <div class="row align-items-center">
+            
+            <div class="col-md-6 mb-5 mb-md-0 text-center reveal-left">
+                <a href="https://youtu.be/5AXKCn4Uh8w" target="_blank" rel="noopener noreferrer" class="video-thumbnail mx-auto" style="max-width: 450px;">
+                    <img src="https://images.pexels.com/photos/2166711/pexels-photo-2166711.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" alt="Experience Tour">
+                    <div class="overlay">
+                        <div class="play-btn-pulse"><i class="fa fa-play"></i></div>
+                    </div>
+                </a>
+                <h3 class="mt-4 font-weight-bold text-white">Experience the Magic</h3>
+                <p class="small text-warning">Take a virtual tour</p>
+            </div>
+            
+            <div class="col-md-6 reveal-right">
+                <div class="glass-panel text-left">
+                    <span class="font-cursive">About Us</span>
+                    <h2 class="mb-4">Make Your Tour Memorable and Safe With Us</h2>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+                    <a href="#page2" class="btn btn-custom mt-4 d-inline-block">Book Your Destination</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="page7" class="stacked-page">
+    <div class="content-wrap m-auto text-center w-100">
+        <div class="glass-panel d-inline-block px-5 py-4 mb-5 reveal-up">
+            <span class="font-cursive">Testimonial</span>
+            <h2 class="mb-0">Tourist Feedback</h2>
+        </div>
+        <div class="row justify-content-center" id="testimonials-container"></div>
+    </div>
+</section>
+
+<section id="page8" class="stacked-page">
+    <div class="content-wrap m-auto text-center w-100">
+        <div class="glass-panel d-inline-block px-5 py-4 mb-5 reveal-up">
+            <span class="font-cursive">Our Blog</span>
+            <h2 class="mb-0">Recent Post</h2>
+        </div>
+        <div class="row text-left" id="blog-container"></div>
+    </div>
+</section>
+
+<section id="page9" class="stacked-page">
+    <div class="content-wrap w-100 d-flex flex-column h-100 pt-5">
+        <div class="text-center glass-panel mb-5 reveal-up" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), url('https://images.pexels.com/photos/261204/pexels-photo-261204.jpeg?auto=compress&cs=tinysrgb&w=1920'); background-size: cover; padding: 60px;">
+            <span class="font-cursive">Start Your Journey</span>
+            <h2 class="mb-3">We Are Pacific A Travel Agency</h2>
+            <p class="lead">We can manage your dream vacation. A small river named Duden flows by their place.</p>
+            <a href="mailto:info@yourdomain.com" class="btn btn-custom px-5 py-3 mt-4 shadow-lg d-inline-block">Ask For A Quote</a>
+        </div>
+        
+        <footer class="glass-panel mt-auto p-5 reveal-up delay-2" style="border-radius: 20px 20px 0 0;">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4 class="mb-4 font-cursive" style="font-size:2.5rem; text-transform:none;">About</h4>
+                    <p class="small">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                    <ul class="list-inline mt-4">
+                        <li class="list-inline-item"><a href="#" class="btn btn-outline-warning rounded-circle"><i class="fa fa-twitter"></i></a></li>
+                        <li class="list-inline-item"><a href="#" class="btn btn-outline-warning rounded-circle"><i class="fa fa-facebook"></i></a></li>
+                        <li class="list-inline-item"><a href="#" class="btn btn-outline-warning rounded-circle"><i class="fa fa-instagram"></i></a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4 class="mb-4 font-weight-bold">Information</h4>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="py-2 d-block text-white"><i class="fa fa-angle-right text-warning mr-2"></i>Online Enquiry</a></li>
+                        <li><a href="#" class="py-2 d-block text-white"><i class="fa fa-angle-right text-warning mr-2"></i>General Enquiries</a></li>
+                        <li><a href="#" class="py-2 d-block text-white"><i class="fa fa-angle-right text-warning mr-2"></i>Booking Conditions</a></li>
+                        <li><a href="#" class="py-2 d-block text-white"><i class="fa fa-angle-right text-warning mr-2"></i>Privacy and Policy</a></li>
+                        <li><a href="#" class="py-2 d-block text-white"><i class="fa fa-angle-right text-warning mr-2"></i>Refund Policy</a></li>
+                        <li><a href="#" class="py-2 d-block text-white"><i class="fa fa-angle-right text-warning mr-2"></i>Call Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4 class="mb-4 font-weight-bold">Experience</h4>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="py-2 d-block text-white"><i class="fa fa-angle-right text-warning mr-2"></i>Adventure</a></li>
+                        <li><a href="#" class="py-2 d-block text-white"><i class="fa fa-angle-right text-warning mr-2"></i>Hotel and Restaurant</a></li>
+                        <li><a href="#" class="py-2 d-block text-white"><i class="fa fa-angle-right text-warning mr-2"></i>Beach</a></li>
+                        <li><a href="#" class="py-2 d-block text-white"><i class="fa fa-angle-right text-warning mr-2"></i>Nature</a></li>
+                        <li><a href="#" class="py-2 d-block text-white"><i class="fa fa-angle-right text-warning mr-2"></i>Camping</a></li>
+                        <li><a href="#" class="py-2 d-block text-white"><i class="fa fa-angle-right text-warning mr-2"></i>Party</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4 class="mb-4 font-weight-bold">Have a Questions?</h4>
+                    <ul class="list-unstyled small">
+                        <li class="mb-3 d-flex"><i class="fa fa-map-marker text-warning mr-3 mt-1 fa-lg"></i><span>203 Fake St. Mountain View, San Francisco, California, USA</span></li>
+                        <li class="mb-3 d-flex"><i class="fa fa-phone text-warning mr-3 mt-1 fa-lg"></i><a href="tel:+23923929210" class="text-white">+2 392 3929 210</a></li>
+                        <li class="mb-3 d-flex"><i class="fa fa-paper-plane text-warning mr-3 mt-1 fa-lg"></i><a href="mailto:info@yourdomain.com" class="text-white">info@yourdomain.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row pt-4 mt-4 border-top border-secondary">
+                <div class="col-12 text-center small text-white-50">
+                    Copyright &copy;<span id="year"></span> All rights reserved | Pacific Travel Agency
+                </div>
+            </div>
+        </footer>
+    </div>
+</section>
+
+<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.min.js"></script>
+<script>
+    (function(){
+        const destinations = [
+            { name: 'Philippines', tours: 8, img: 'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=600', alt: 'Island Paradise' },
+            { name: 'Canada', tours: 2, img: 'https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg?auto=compress&cs=tinysrgb&w=600', alt: 'Mountain Views' },
+            { name: 'Thailand', tours: 5, img: 'https://images.pexels.com/photos/1450360/pexels-photo-1450360.jpeg?auto=compress&cs=tinysrgb&w=600', alt: 'Ancient Temples' },
+            { name: 'Australia', tours: 5, img: 'https://images.pexels.com/photos/533851/pexels-photo-533851.jpeg?auto=compress&cs=tinysrgb&w=600', alt: 'Coastal Cities' },
+            { name: 'Greece', tours: 7, img: 'https://images.pexels.com/photos/1619299/pexels-photo-1619299.jpeg?auto=compress&cs=tinysrgb&w=600', alt: 'Historic Ruins' }
+        ];
+
+        const tours = [
+            { price: '$550', days: '8 Days Tour', title: 'Banaue Rice Terraces', loc: 'Banaue, Ifugao, Philippines', img: 'https://images.pexels.com/photos/1174732/pexels-photo-1174732.jpeg?auto=compress&cs=tinysrgb&w=600', alt: 'Mountain Resort', amenity: 'Near Mountain' },
+            { price: '$550', days: '10 Days Tour', title: 'Palawan Beach Retreat', loc: 'Palawan, Philippines', img: 'https://images.pexels.com/photos/1531660/pexels-photo-1531660.jpeg?auto=compress&cs=tinysrgb&w=600', alt: 'Beachfront', amenity: 'Near Beach' },
+            { price: '$550', days: '7 Days Tour', title: 'Santorini Sunset', loc: 'Santorini, Greece', img: 'https://images.pexels.com/photos/457882/pexels-photo-457882.jpeg?auto=compress&cs=tinysrgb&w=600', alt: 'Island View', amenity: 'Near Beach' },
+            { price: '$550', days: '8 Days Tour', title: 'Banff National Park', loc: 'Alberta, Canada', img: 'https://images.pexels.com/photos/2387873/pexels-photo-2387873.jpeg?auto=compress&cs=tinysrgb&w=600', alt: 'Lake View', amenity: 'Near Mountain' },
+            { price: '$550', days: '10 Days Tour', title: 'Sydney Harbor Experience', loc: 'Sydney, Australia', img: 'https://images.pexels.com/photos/261204/pexels-photo-261204.jpeg?auto=compress&cs=tinysrgb&w=600', alt: 'City Lights', amenity: 'Near Beach' },
+            { price: '$550', days: '7 Days Tour', title: 'Phuket Island Hopper', loc: 'Phuket, Thailand', img: 'https://images.pexels.com/photos/2166711/pexels-photo-2166711.jpeg?auto=compress&cs=tinysrgb&w=600', alt: 'Tropical Escape', amenity: 'Near Beach' }
+        ];
+
+        const testimonials = [
+            { name: 'Roger Scott', role: 'Marketing Manager', rating: 5, text: 'Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.', img: 'Frequent Traveler' },
+            { name: 'Sarah Miller', role: 'Photographer', rating: 5, text: 'A small river named Duden flows by their place and supplies it with the necessary regelialia.', img: 'Adventure Seeker' },
+            { name: 'James Doe', role: 'Web Developer', rating: 5, text: 'It is a paradisematic country, in which roasted parts of sentences fly into your mouth.', img: 'Solo Backpacker' }
+        ];
+
+        const blogs = [
+            { title: 'Top 10 Most Popular Places In The World', date: '11 September 2023', img: 'https://images.pexels.com/photos/1323550/pexels-photo-1323550.jpeg?auto=compress&cs=tinysrgb&w=600', alt: 'Travel Guide' },
+            { title: 'How to Travel on a Budget in Europe', date: '05 October 2023', img: 'https://images.pexels.com/photos/189296/pexels-photo-189296.jpeg?auto=compress&cs=tinysrgb&w=600', alt: 'Budget Travel' },
+            { title: 'The Ultimate Packing List for Southeast Asia', date: '22 November 2023', img: 'https://images.pexels.com/photos/3601425/pexels-photo-3601425.jpeg?auto=compress&cs=tinysrgb&w=600', alt: 'Packing Tips' }
+        ];
+
+        function renderDestinations() {
+            const c = document.getElementById('destinations-container');
+            destinations.forEach((d,i) => {
+                const col = document.createElement('div');
+                col.className = `col-md-4 col-sm-6 reveal-up delay-${(i%3)+1}`;
+                col.innerHTML = `
+                    <div class="data-card">
+                        <img src="${d.img}" alt="${d.name}">
+                        <div class="card-body">
+                            <h3>${d.name}</h3>
+                            <span class="text-warning font-weight-bold">${d.tours} Tours</span><br>
+                            <small>${d.alt}</small>
+                        </div>
+                    </div>`;
+                c.appendChild(col);
+            });
+        }
+
+        function renderTours() {
+            const c = document.getElementById('tours-container');
+            tours.forEach((t,i) => {
+                const col = document.createElement('div');
+                col.className = `col-lg-4 col-md-6 reveal-up delay-${(i%4)+1}`;
+                col.innerHTML = `
+                    <div class="data-card">
+                        <img src="${t.img}" alt="${t.title}">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge badge-warning text-dark p-2" style="font-size: 0.9rem;">${t.price}/person</span>
+                                <span class="small font-weight-bold text-white-50"><i class="fa fa-clock-o"></i> ${t.days}</span>
+                            </div>
+                            <h4 class="mt-2 mb-3">${t.title}</h4>
+                            <p class="small mb-3"><i class="fa fa-map-marker text-warning mr-2"></i>${t.loc}</p>
+                            <ul class="list-inline small border-top border-secondary pt-3 mt-3 mb-0">
+                                <li class="list-inline-item mr-3"><i class="fa fa-shower text-warning mr-1"></i> 2</li>
+                                <li class="list-inline-item mr-3"><i class="fa fa-bed text-warning mr-1"></i> 3</li>
+                                <li class="list-inline-item"><i class="fa fa-map text-warning mr-1"></i> ${t.amenity}</li>
+                            </ul>
+                        </div>
+                    </div>`;
+                c.appendChild(col);
+            });
+        }
+
+        function renderTestimonials() {
+            const c = document.getElementById('testimonials-container');
+            testimonials.slice(0,3).forEach((t,i) => {
+                const col = document.createElement('div');
+                col.className = `col-md-4 mb-4 reveal-up delay-${(i%3)+1}`;
+                col.innerHTML = `
+                    <div class="glass-panel h-100 d-flex flex-column">
+                        <p class="text-warning mb-3" style="font-size: 1.2rem; letter-spacing: 2px;">★★★★★</p>
+                        <p class="mb-4 flex-grow-1 font-italic">"${t.text}"</p>
+                        <div class="d-flex align-items-center">
+                            <img src="https://i.pravatar.cc/100?img=${i+12}" class="rounded-circle mr-3" width="60" height="60" alt="avatar" style="border: 2px solid var(--accent);">
+                            <div>
+                                <h5 class="text-white mb-0" style="font-size: 1.1rem;">${t.name}</h5>
+                                <small class="text-warning text-uppercase font-weight-bold" style="font-size: 0.7rem; letter-spacing: 1px;">${t.role}</small><br>
+                            </div>
+                        </div>
+                    </div>`;
+                c.appendChild(col);
+            });
+        }
+
+        function renderBlogs() {
+            const c = document.getElementById('blog-container');
+            blogs.forEach((b,i) => {
+                const col = document.createElement('div');
+                col.className = `col-md-4 mb-4 reveal-up delay-${i+1}`;
+                col.innerHTML = `
+                    <div class="data-card h-100">
+                        <img src="${b.img}" alt="${b.title}">
+                        <div class="card-body">
+                            <div class="bg-warning text-dark p-2 d-inline-block rounded font-weight-bold mb-3" style="font-size: 0.8rem;">${b.date}</div>
+                            <h4 class="mt-1" style="font-size: 1.3rem; line-height: 1.4;">${b.title}</h4>
+                            <small class="mt-3 text-uppercase font-weight-bold d-block text-white-50" style="letter-spacing: 1px;">${b.alt}</small>
+                        </div>
+                    </div>`;
+                c.appendChild(col);
+            });
+        }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            document.getElementById('year').textContent = new Date().getFullYear();
+            
+            renderDestinations(); 
+            renderTours(); 
+            renderTestimonials(); 
+            renderBlogs();
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(e => { 
+                    if(e.isIntersecting) e.target.classList.add('is-visible'); 
+                });
+            }, { threshold: 0.15 });
+            
+            document.querySelectorAll('.stacked-page').forEach(s => observer.observe(s));
+            document.getElementById('page1').classList.add('is-visible');
+        });
+    })();
+</script>
+</body>
+</html>
